@@ -111,3 +111,20 @@ footer{max-width:1000px;margin:64px auto 0;padding:28px 20px 40px;border-top:1px
 .contact-hint{font-size:.82rem;color:var(--muted);margin-top:10px!important}
 body.modal-open{overflow:hidden}
 @media (max-width:760px){.hero{grid-template-columns:1fr}.chart{height:180px}}
+
+/* Project filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.filter-btn{font:inherit;font-size:.92rem;font-weight:500;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.filter-btn:hover{border-color:var(--accent)}
+.filter-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.filter-btn .count{opacity:.7;margin-left:6px;font-size:.8rem}
+.card[hidden]{display:none}
+.no-results{color:var(--muted)}
+.banner{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:1px solid var(--line);border-radius:6px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 22%,var(--surface)),var(--surface))}
+.banner span{font:800 1.8rem/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:.08em;color:var(--accent)}
+.card[data-tech^="Excel"] .banner{background:linear-gradient(135deg,color-mix(in srgb,#26845b 28%,var(--surface)),var(--surface))}
+.card[data-tech^="Excel"] .banner span{color:#26845b}
+@media (prefers-color-scheme:dark){.card[data-tech^="Excel"] .banner span{color:#4cc790}}
+.card[data-tech="Power BI"] .banner span{color:#b8821f}
+.card[data-tech="MySQL"] .banner span{color:#168f9a}
+.card[data-tech="Python"] .banner span{color:#397fd5}
